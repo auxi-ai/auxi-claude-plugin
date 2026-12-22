@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "auxi": {
+      "type": "http",
+      "url": "https://mcp.auxi.ai/mcp"
+    }
+  }
+}

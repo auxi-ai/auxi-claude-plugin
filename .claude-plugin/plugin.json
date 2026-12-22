@@ -1,0 +1,17 @@
+{
+  "name": "auxi",
+  "displayName": "auxi",
+  "version": "1.0.0",
+  "description": "Work on PowerPoint presentations through auxi: the auxi connector plus a skill that teaches Claude which tool answers which request. The auxi add-in must be running in PowerPoint for most tools.",
+  "author": {
+    "name": "auxi",
+    "url": "https://www.auxi.ai"
+  },
+  "homepage": "https://www.auxi.ai",
+  "repository": "https://github.com/auxi-ai/auxi-claude-plugin",
+  "privacyPolicyUrl": "https://www.auxi.ai/privacy-policy",
+  "supportUrl": "https://www.auxi.ai/support",
+  "documentationUrl": "https://www.auxi.ai/claude-connector",
+  "termsOfServiceUrl": "https://auxi.ai/license-agreement",
+  "keywords": ["powerpoint", "presentations", "slides", "auxi"]
+}
